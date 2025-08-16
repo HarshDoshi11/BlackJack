@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="black.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackJack</title>
+</head>
+<body>
+
+    <h1> BlackJack</h1>      
+<h2 id="message-el"> Want to play a round?</h2>
+
+<div class="button-row">
+    <button onclick="startGame()">Start Game</button>
+    <button id="h" onclick="newcard()">Get a new card</button>
+    <button onclick="stand()">Stand</button>
+</div>
+
+<h2 class="cards-el">Card: </h2>
+<h2 class="sum-el">Sum: </h2>
+<h2 class="dealer-cards-el">Dealer's Cards:</h2>
+<h2 class="dealer-sum-el">Dealer's Sum:</h2>
+<h3> Balance: </h3>
+<p id="player-el"></p>
+<script src="blac.js"></script>     
+</body>
+</html>
